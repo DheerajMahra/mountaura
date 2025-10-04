@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Raleway:wght@300;400;500;600;700&display=swap");
+
+@theme {
+  --font-family-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-family-sans: "Raleway", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary-50: #f0f9f4;
+  --color-primary-100: #dcf1e3;
+  --color-primary-200: #bae3cb;
+  --color-primary-300: #8dcfaa;
+  --color-primary-400: #5db387;
+  --color-primary-500: #3d9869;
+  --color-primary-600: #2a7a53;
+  --color-primary-700: #226244;
+  --color-primary-800: #1d4d37;
+  --color-primary-900: #18402e;
+
+  --color-accent-50: #fefce8;
+  --color-accent-100: #fef9c3;
+  --color-accent-200: #fef08a;
+  --color-accent-300: #fde047;
+  --color-accent-400: #facc15;
+  --color-accent-500: #eab308;
+  --color-accent-600: #ca8a04;
+  --color-accent-700: #a16207;
+  --color-accent-800: #854d0e;
+  --color-accent-900: #713f12;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  color: #1f2937;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-family-serif);
+}
