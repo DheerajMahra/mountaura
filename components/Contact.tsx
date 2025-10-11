@@ -46,10 +46,10 @@ export default function Contact() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">Email Us</h3>
               <a
-                href="mailto:info@mountaurakanatal.com"
+                href="mailto:info@hotelmountaura.com"
                 className="text-primary-600 hover:text-primary-700 transition-colors text-lg font-semibold break-all"
               >
-                info@mountaurakanatal.com
+                info@hotelmountaura.com
               </a>
               <p className="text-sm text-gray-600 mt-2 font-light">Quick response</p>
             </div>

@@ -130,7 +130,7 @@ This project is created for MountAura Stay & Dine.
 
 ## 🤝 Support
 
-For any queries, contact: info@mountaurakanatal.com
+For any queries, contact: info@hotelmountaura.com
 
 ---
 

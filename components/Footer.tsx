@@ -97,10 +97,10 @@ export default function Footer() {
               <div className="flex items-center gap-3">
                 <Mail className="text-primary-400 flex-shrink-0" size={20} />
                 <a
-                  href="mailto:info@mountaurakanatal.com"
+                  href="mailto:info@hotelmountaura.com"
                   className="text-gray-400 hover:text-primary-400 transition-colors font-light text-sm break-all"
                 >
-                  info@mountaurakanatal.com
+                  info@hotelmountaura.com
                 </a>
               </div>
             </div>
