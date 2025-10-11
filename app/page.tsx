@@ -10,6 +10,7 @@ import Attractions from "@/components/Attractions";
 import Testimonials from "@/components/Testimonials";
 import Gallery from "@/components/Gallery";
 import Policies from "@/components/Policies";
+import HowToReach from "@/components/HowToReach";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
@@ -30,10 +31,11 @@ export default function Home() {
       <About />
       <Rooms />
       <Facilities />
-      <Attractions />
-      <Testimonials />
       <Gallery />
+      <Attractions />
       <Policies />
+      <Testimonials />
+      <HowToReach />
       <Contact />
       <Footer />
       <FloatingElements />

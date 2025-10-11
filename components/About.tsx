@@ -39,12 +39,12 @@ export default function About() {
                 </span>
               </div>
             </div>
-            <h2 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight leading-tight">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight leading-tight">
               Where Mountains
               <br />
               Meet Memories
             </h2>
-            <p className="text-xl text-gray-500 max-w-2xl mx-auto mb-10 font-light">
+            <p className="text-lg text-gray-500 max-w-2xl mx-auto mb-10 font-light">
               Experience tranquility and adventure in the majestic hills of Kanatal, Uttarakhand
             </p>
 
@@ -78,35 +78,11 @@ export default function About() {
           ))}
         </div>
 
-        {/* Large Image Section */}
-        <AnimatedSection delay={0.5}>
-          <div className="mt-24 grid lg:grid-cols-2 gap-8">
-            <div className="relative h-[600px] rounded-none overflow-hidden shadow-2xl group">
-              <div
-                className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
-                style={{
-                  backgroundImage:
-                    "url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80')"
-                }}
-              />
-            </div>
-            <div className="relative h-[600px] rounded-none overflow-hidden shadow-2xl group">
-              <div
-                className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
-                style={{
-                  backgroundImage:
-                    "url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80')"
-                }}
-              />
-            </div>
-          </div>
-        </AnimatedSection>
-
         {/* Description */}
         <AnimatedSection delay={0.7}>
           <div className="mt-20 text-center max-w-4xl mx-auto">
             <p className="text-xl md:text-2xl text-gray-600 leading-relaxed font-light">
-              Nestled in the serene hills of Kanatal, MountAura Dine & Stay offers a perfect blend
+              Nestled in the serene hills of Kanatal, MountAura Stay & Dine offers a perfect blend
               of comfort, scenic beauty, and warm hospitality. Whether you&apos;re seeking
               adventure, a romantic getaway, or a peaceful retreat, MountAura welcomes you with open
               arms.

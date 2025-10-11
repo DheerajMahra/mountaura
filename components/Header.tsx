@@ -27,8 +27,9 @@ export default function Header() {
     { label: "Home", id: "hero" },
     { label: "Rooms", id: "rooms" },
     { label: "Facilities", id: "facilities" },
-    { label: "Attractions", id: "attractions" },
     { label: "Gallery", id: "gallery" },
+    { label: "Policies", id: "policies" },
+    { label: "How to Reach", id: "how-to-reach" },
     { label: "Contact", id: "contact" }
   ];
 
@@ -47,7 +48,7 @@ export default function Header() {
               isScrolled ? "text-gray-900" : "text-white"
             }`}
           >
-            MountAura
+            MountAura Stay & Dine
           </button>
 
           {/* Desktop Navigation */}

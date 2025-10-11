@@ -12,10 +12,10 @@ export default function Policies() {
             <p className="text-primary-600 uppercase tracking-widest text-sm font-semibold mb-4">
               Important Information
             </p>
-            <h2 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight">
               Policies
             </h2>
-            <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto">
+            <p className="text-lg text-gray-600 font-light max-w-2xl mx-auto">
               Please read our policies carefully before booking your stay
             </p>
           </div>

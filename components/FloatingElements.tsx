@@ -26,11 +26,11 @@ export default function FloatingElements() {
         {/* Ripple animations */}
         <div className="absolute inset-0 flex items-center justify-center">
           <div
-            className="absolute w-16 h-16 bg-[#25D366] rounded-full opacity-75 animate-ping"
+            className="absolute w-12 h-12 bg-[#25D366] rounded-full opacity-75 animate-ping"
             style={{ animationDuration: "2s" }}
           />
           <div
-            className="absolute w-16 h-16 bg-[#25D366] rounded-full opacity-75 animate-ping"
+            className="absolute w-12 h-12 bg-[#25D366] rounded-full opacity-75 animate-ping"
             style={{ animationDuration: "2s", animationDelay: "4s" }}
           />
         </div>
@@ -40,11 +40,11 @@ export default function FloatingElements() {
           href="https://wa.me/917011070889"
           target="_blank"
           rel="noopener noreferrer"
-          className="relative bg-[#25D366] hover:bg-[#20BA5A] text-white p-4 rounded-full shadow-2xl transition-colors flex items-center justify-center"
+          className="relative bg-[#25D366] hover:bg-[#20BA5A] text-white p-3 rounded-full shadow-2xl transition-colors flex items-center justify-center"
         >
           <svg
-            width="36"
-            height="36"
+            width="24"
+            height="24"
             viewBox="0 0 24 24"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
@@ -62,7 +62,7 @@ export default function FloatingElements() {
         {showBackToTop && (
           <motion.button
             onClick={scrollToTop}
-            className="fixed bottom-28 right-8 bg-primary-600 hover:bg-primary-700 text-white p-5 rounded-full shadow-2xl z-40 transition-colors"
+            className="fixed bottom-24 right-8 bg-primary-600 hover:bg-primary-700 text-white p-3 rounded-full shadow-2xl z-40 transition-colors"
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0, opacity: 0 }}
@@ -70,7 +70,7 @@ export default function FloatingElements() {
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.95 }}
           >
-            <ArrowUp size={26} />
+            <ArrowUp size={20} />
           </motion.button>
         )}
       </AnimatePresence>

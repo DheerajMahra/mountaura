@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -15,12 +16,14 @@ export default function Hero() {
     <section id="hero" className="relative h-screen w-full overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
-        <div
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105"
-          style={{
-            backgroundImage:
-              "url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920&q=80')"
-          }}
+        <Image
+          src="/images/gallery/hotel-surroundings.jpeg"
+          alt="Mountain landscape"
+          fill
+          priority
+          quality={90}
+          sizes="100vw"
+          className="object-cover scale-105"
         />
         <div className="absolute inset-0 bg-black/40" />
       </div>
@@ -38,28 +41,15 @@ export default function Hero() {
                 Kanatal, Uttarakhand
               </span>
             </div>
-            <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold text-white mb-10 leading-none tracking-tight">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-10 leading-none tracking-tight">
               MountAura
               <br />
-              Dine & Stay
+              Stay & Dine
             </h1>
             <p className="text-xl md:text-2xl text-white/90 mb-12 font-light leading-relaxed max-w-3xl mx-auto">
               Experience tranquility in the heart of the Uttarakhand
             </p>
           </motion.div>
-
-          {/*           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.5 }}
-          >
-            <button
-              onClick={() => scrollToSection('rooms')}
-              className="px-14 py-5 bg-white hover:bg-gray-100 text-gray-900 text-base font-semibold transition-all uppercase tracking-wider shadow-2xl"
-            >
-              Reserve Now
-            </button>
-          </motion.div> */}
         </div>
       </div>
 

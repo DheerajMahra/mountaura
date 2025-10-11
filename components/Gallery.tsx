@@ -1,54 +1,55 @@
 "use client";
 
+import Image from "next/image";
 import AnimatedSection from "./AnimatedSection";
 import { useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 
 const galleryImages = [
   {
-    url: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80",
-    title: "Mountain Sunrise",
+    url: "/images/gallery/morning-view.jpeg",
+    title: "Morning View",
     category: "Views"
   },
   {
-    url: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80",
-    title: "Valley View",
+    url: "/images/gallery/deluxe-room-view.jpeg",
+    title: "Deluxe Room View",
     category: "Views"
   },
   {
-    url: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80",
-    title: "Deluxe Room",
-    category: "Rooms"
+    url: "/images/gallery/deluxe-room-view-1.jpeg",
+    title: "Deluxe Room View",
+    category: "Views"
   },
   {
-    url: "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=1200&q=80",
-    title: "Bonfire Evening",
-    category: "Activities"
-  },
-  {
-    url: "https://images.unsplash.com/photo-1504851149312-7a075b496cc7?w=1200&q=80",
-    title: "Local Cuisine",
-    category: "Dining"
-  },
-  {
-    url: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=1200&q=80",
-    title: "Family Room",
-    category: "Rooms"
-  },
-  {
-    url: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200&q=80",
-    title: "Hotel Exterior",
+    url: "/images/gallery/hotel-view.jpeg",
+    title: "Hotel View",
     category: "Property"
   },
   {
-    url: "https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?w=1200&q=80",
-    title: "Sunset View",
-    category: "Views"
+    url: "/images/gallery/hotel-surroundings.jpeg",
+    title: "Hotel Surroundings",
+    category: "Property"
   },
   {
-    url: "https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=1200&q=80",
-    title: "Mountain Trail",
-    category: "Activities"
+    url: "/images/gallery/room.jpeg",
+    title: "Room",
+    category: "Rooms"
+  },
+  {
+    url: "/images/gallery/bathroom.jpeg",
+    title: "Bathroom",
+    category: "Rooms"
+  },
+  {
+    url: "/images/gallery/resturant.jpeg",
+    title: "Restaurant",
+    category: "Dining"
+  },
+  {
+    url: "/images/gallery/parking.jpeg",
+    title: "Resturant & Parking",
+    category: "Property"
   }
 ];
 
@@ -81,10 +82,10 @@ export default function Gallery() {
             <p className="text-primary-600 uppercase tracking-widest text-sm font-semibold mb-4">
               Our Gallery
             </p>
-            <h2 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight">
               Moments at MountAura
             </h2>
-            <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto">
+            <p className="text-lg text-gray-600 font-light max-w-2xl mx-auto">
               Explore the beauty and experiences that await you at our mountain retreat
             </p>
           </div>
@@ -98,9 +99,12 @@ export default function Gallery() {
                 className="relative h-72 overflow-hidden cursor-pointer group"
                 onClick={() => setSelectedImage(index)}
               >
-                <div
-                  className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-                  style={{ backgroundImage: `url('${image.url}')` }}
+                <Image
+                  src={image.url}
+                  alt={image.title}
+                  fill
+                  sizes="(max-width: 640px) 50vw, (max-width: 768px) 50vw, 33vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
@@ -155,11 +159,16 @@ export default function Gallery() {
 
           {/* Image Container */}
           <div className="max-w-6xl w-full px-4" onClick={e => e.stopPropagation()}>
-            <img
-              src={galleryImages[selectedImage].url}
-              alt={galleryImages[selectedImage].title}
-              className="w-full h-auto max-h-[85vh] object-contain"
-            />
+            <div className="relative w-full" style={{ maxHeight: "85vh", aspectRatio: "16/10" }}>
+              <Image
+                src={galleryImages[selectedImage].url}
+                alt={galleryImages[selectedImage].title}
+                fill
+                sizes="(max-width: 1536px) 100vw, 1536px"
+                className="object-contain"
+                quality={95}
+              />
+            </div>
 
             {/* Image Info */}
             <div className="text-center mt-6">

@@ -5,34 +5,34 @@ import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Priya Sharma",
-    location: "Mumbai, India",
+    name: "Dheeraj Mahra",
+    location: "New Delhi, India",
     rating: 5,
-    text: "MountAura exceeded all our expectations! The views were breathtaking, the rooms were cozy, and the hospitality was outstanding. Perfect romantic getaway in the mountains.",
-    initials: "PS",
+    text: "Breathtaking views and outstanding hospitality. Perfect mountain getaway!",
+    initials: "DM",
     bgColor: "from-pink-400 to-rose-500"
   },
   {
-    name: "Rahul Verma",
-    location: "Delhi, India",
+    name: "Rahul Singh",
+    location: "New Delhi, India",
     rating: 5,
-    text: "Our family had an amazing time. The bonfire evenings, delicious Pahadi food, and the peaceful surroundings made it unforgettable. Highly recommended for families!",
-    initials: "RV",
+    text: "Amazing bonfire evenings and delicious Pahadi food. Highly recommended!",
+    initials: "RS",
     bgColor: "from-blue-400 to-indigo-500"
   },
   {
-    name: "Ananya Gupta",
-    location: "Bangalore, India",
+    name: "Aman Negi",
+    location: "Rishikesh, India",
     rating: 5,
-    text: "A hidden gem in Kanatal! The sunrise views from the room were magical. The staff went above and beyond to make our stay comfortable. Will definitely return.",
-    initials: "AG",
+    text: "Hidden gem with magical sunrise views. Will definitely return!",
+    initials: "AN",
     bgColor: "from-purple-400 to-violet-500"
   }
 ];
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-32 bg-gray-50 relative overflow-hidden">
+    <section id="testimonials" className="py-20 bg-gray-50 relative overflow-hidden">
       {/* Hand-drawn style background pattern - Fills entire section */}
       <div className="absolute inset-0 opacity-5">
         <div
@@ -46,46 +46,45 @@ export default function Testimonials() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <AnimatedSection>
-          <div className="text-center mb-20">
-            <p className="text-primary-600 uppercase tracking-widest text-sm font-semibold mb-4">
+          <div className="text-center mb-12">
+            <p className="text-primary-600 uppercase tracking-widest text-sm font-semibold mb-3">
               Testimonials
             </p>
-            <h2 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight">
               What Our Guests Say
             </h2>
-            <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto">
-              Don&apos;t just take our word for it. Here&apos;s what our guests have to say about
-              their experience.
+            <p className="text-lg text-gray-600 font-light max-w-2xl mx-auto">
+              Hear from our happy guests about their experience
             </p>
           </div>
         </AnimatedSection>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-6">
           {testimonials.map((testimonial, index) => (
             <AnimatedSection key={testimonial.name} delay={index * 0.15}>
-              <div className="bg-white p-10 shadow-xl hover:shadow-2xl transition-all duration-500 h-full flex flex-col">
+              <div className="bg-white p-6 shadow-xl hover:shadow-2xl transition-all duration-500 h-full flex flex-col">
                 {/* Rating Stars */}
-                <div className="flex gap-1 mb-6">
+                <div className="flex gap-1 mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="fill-accent-400 text-accent-400" size={20} />
+                    <Star key={i} className="fill-accent-400 text-accent-400" size={18} />
                   ))}
                 </div>
 
                 {/* Testimonial Text */}
-                <p className="text-gray-700 text-lg mb-8 leading-relaxed font-light flex-grow">
+                <p className="text-gray-700 text-base mb-6 leading-relaxed font-light flex-grow">
                   &quot;{testimonial.text}&quot;
                 </p>
 
                 {/* Author Info */}
-                <div className="flex items-center gap-4 pt-6 border-t border-gray-200">
+                <div className="flex items-center gap-3 pt-4 border-t border-gray-200">
                   <div
-                    className={`w-16 h-16 rounded-full bg-gradient-to-br ${testimonial.bgColor} flex items-center justify-center flex-shrink-0`}
+                    className={`w-12 h-12 rounded-full bg-gradient-to-br ${testimonial.bgColor} flex items-center justify-center flex-shrink-0`}
                   >
-                    <span className="text-white font-bold text-xl">{testimonial.initials}</span>
+                    <span className="text-white font-bold text-lg">{testimonial.initials}</span>
                   </div>
                   <div>
-                    <p className="font-semibold text-gray-900 text-lg">{testimonial.name}</p>
-                    <p className="text-sm text-gray-500 font-light">{testimonial.location}</p>
+                    <p className="font-semibold text-gray-900 text-base">{testimonial.name}</p>
+                    <p className="text-xs text-gray-500 font-light">{testimonial.location}</p>
                   </div>
                 </div>
               </div>

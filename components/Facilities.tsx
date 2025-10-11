@@ -76,10 +76,10 @@ export default function Facilities() {
             <p className="text-primary-600 uppercase tracking-widest text-sm font-semibold mb-4">
               What We Offer
             </p>
-            <h2 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight">
               Amenities & Facilities
             </h2>
-            <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto">
+            <p className="text-lg text-gray-600 font-light max-w-2xl mx-auto">
               Everything you need for a comfortable and memorable mountain escape
             </p>
           </div>
@@ -103,20 +103,6 @@ export default function Facilities() {
             </AnimatedSection>
           ))}
         </div>
-
-        {/* Additional Info Banner */}
-        <AnimatedSection delay={0.6}>
-          <div className="mt-16 bg-primary-600 text-white p-10 text-center">
-            <h3 className="text-3xl font-bold mb-4">Need Something Special?</h3>
-            <p className="text-lg font-light mb-6 max-w-2xl mx-auto">
-              We offer customized packages for special occasions, corporate events, and extended
-              stays. Contact us to learn more.
-            </p>
-            <button className="px-8 py-3 bg-white text-primary-600 hover:bg-gray-100 font-semibold transition-all uppercase tracking-wider text-sm">
-              Request Custom Package
-            </button>
-          </div>
-        </AnimatedSection>
       </div>
     </section>
   );

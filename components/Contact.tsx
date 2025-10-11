@@ -12,10 +12,10 @@ export default function Contact() {
             <p className="text-primary-600 uppercase tracking-widest text-sm font-semibold mb-4">
               Contact Us
             </p>
-            <h2 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 tracking-tight">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight">
               Get in Touch
             </h2>
-            <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto">
+            <p className="text-lg text-gray-600 font-light max-w-2xl mx-auto">
               We&apos;re here to help plan your perfect mountain escape. Reach out to us anytime!
             </p>
           </div>
@@ -24,7 +24,7 @@ export default function Contact() {
         {/* Contact Cards */}
         <div className="grid md:grid-cols-3 gap-6 mb-16">
           <AnimatedSection delay={0.1}>
-            <div className="bg-primary-50 p-8 text-center hover:shadow-lg transition-all duration-300">
+            <div className="bg-primary-50 p-8 text-center hover:shadow-lg transition-all duration-300 h-full">
               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-600 rounded-full mb-6">
                 <Phone className="text-white" size={28} />
               </div>
@@ -40,7 +40,7 @@ export default function Contact() {
           </AnimatedSection>
 
           <AnimatedSection delay={0.2}>
-            <div className="bg-primary-50 p-8 text-center hover:shadow-lg transition-all duration-300">
+            <div className="bg-primary-50 p-8 text-center hover:shadow-lg transition-all duration-300 h-full">
               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-600 rounded-full mb-6">
                 <Mail className="text-white" size={28} />
               </div>
@@ -56,13 +56,14 @@ export default function Contact() {
           </AnimatedSection>
 
           <AnimatedSection delay={0.3}>
-            <div className="bg-primary-50 p-8 text-center hover:shadow-lg transition-all duration-300">
+            <div className="bg-primary-50 p-8 text-center hover:shadow-lg transition-all duration-300 h-full">
               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-600 rounded-full mb-6">
                 <MapPin className="text-white" size={28} />
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">Visit Us</h3>
-              <p className="text-gray-700 text-lg font-semibold">Kanatal, Uttarakhand</p>
-              <p className="text-sm text-gray-600 mt-2 font-light">249130, India</p>
+              <p className="text-gray-700 text-base font-semibold">MountAura Stay & Dine</p>
+              <p className="text-gray-600 text-sm mt-2 font-light">Near Main Road, Kanatal</p>
+              <p className="text-gray-600 text-sm font-light">Uttarakhand – 249145</p>
             </div>
           </AnimatedSection>
         </div>
@@ -146,14 +147,14 @@ export default function Contact() {
           <AnimatedSection delay={0.4}>
             <div className="bg-gray-100 overflow-hidden shadow-xl h-[500px]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3462.5!2d78.4!3d30.4!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDI0JzAwLjAiTiA3OMKwMjQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                src="https://www.google.com/maps?q=MountAura+Stay+%26+Dine,+Near+Main+Road,+Kanatal,+Uttarakhand+249145&z=15&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="MountAura Location"
+                title="MountAura Stay & Dine Location"
               />
             </div>
           </AnimatedSection>

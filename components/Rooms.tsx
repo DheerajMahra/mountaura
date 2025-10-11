@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import AnimatedSection from "./AnimatedSection";
 import { Users, Maximize } from "lucide-react";
 
@@ -7,24 +8,24 @@ const rooms = [
   {
     title: "Deluxe Room",
     description: "Perfect for couples with valley views and modern comfort.",
-    image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80",
-    price: 3999,
+    image: "/images/rooms/deluxe/deluxe-room.jpeg",
+    price: 0, 
     guests: 2,
     size: 350
   },
   {
-    title: "Family Suite",
+    title: "Family Room",
     description: "Spacious accommodation for families with stunning views.",
-    image: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800&q=80",
-    price: 5999,
+    image: "/images/rooms/family/family-room.jpeg",
+    price: 0,  
     guests: 4,
     size: 500
   },
   {
-    title: "Premium Suite",
+    title: "Standard Room",
     description: "Luxury option with panoramic views and exclusive amenities.",
-    image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80",
-    price: 7999,
+    image: "/images/rooms/standard/standard-room.jpeg",
+    price: 0,
     guests: 3,
     size: 600
   }
@@ -41,10 +42,10 @@ export default function Rooms() {
                 Our Rooms
               </span>
             </div>
-            <h2 className="text-5xl md:text-7xl font-bold text-gray-900 mb-4 tracking-tight">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight">
               Comfort & Luxury
             </h2>
-            <p className="text-xl text-gray-500 max-w-2xl mx-auto font-light">
+            <p className="text-lg text-gray-500 max-w-2xl mx-auto font-light">
               Choose from our carefully designed accommodations for an unforgettable stay
             </p>
           </div>
@@ -56,9 +57,12 @@ export default function Rooms() {
               <div className="bg-white group hover:shadow-2xl transition-all duration-500">
                 {/* Image */}
                 <div className="relative h-80 overflow-hidden">
-                  <div
-                    className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
-                    style={{ backgroundImage: `url('${room.image}')` }}
+                  <Image
+                    src={room.image}
+                    alt={room.title}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
 
@@ -67,8 +71,12 @@ export default function Rooms() {
                   <div className="flex justify-between items-start mb-4">
                     <h3 className="text-2xl font-bold text-gray-900">{room.title}</h3>
                     <div className="text-right">
-                      <p className="text-3xl font-bold text-primary-600">₹{room.price}</p>
-                      <p className="text-xs text-gray-500">per night</p>
+                      {!!room.price && (
+                        <>
+                          <p className="text-3xl font-bold text-primary-600">₹{room.price}</p>
+                          <p className="text-xs text-gray-500">per night</p>
+                        </>
+                      )}
                     </div>
                   </div>
 
