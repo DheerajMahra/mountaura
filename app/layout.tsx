@@ -16,10 +16,10 @@ export const metadata: Metadata = {
     siteName: "MountAura Stay & Dine",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=630",
+        url: "/images/gallery/hotel-surroundings.jpeg",
         width: 1200,
         height: 630,
-        alt: "MountAura Stay & Dine - Mountain View"
+        alt: "MountAura Stay & Dine - Hotel Surroundings"
       }
     ],
     locale: "en_IN",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     title: "MountAura Stay & Dine – Kanatal, Uttarakhand",
     description:
       "Your home amidst the hills. Experience comfort, scenic beauty, and warm hospitality.",
-    images: ["https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=630"]
+    images: ["/images/gallery/hotel-surroundings.jpeg"]
   },
   robots: {
     index: true,
