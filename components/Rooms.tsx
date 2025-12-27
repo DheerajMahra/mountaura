@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import AnimatedSection from "./AnimatedSection";
-import { Users, Maximize } from "lucide-react";
+import { Users } from "lucide-react";
 
 const rooms = [
   {
@@ -10,24 +10,21 @@ const rooms = [
     description: "Perfect for couples with valley views and modern comfort.",
     image: "/images/rooms/deluxe/deluxe-room.jpeg",
     price: 0, 
-    guests: 2,
-    size: 350
+    guests: 2
   },
   {
-    title: "Family Room",
+    title: "Super Deluxe Room",
     description: "Spacious accommodation for families with stunning views.",
     image: "/images/rooms/family/family-room.jpeg",
     price: 0,  
-    guests: 4,
-    size: 500
+    guests: 4
   },
   {
     title: "Standard Room",
     description: "Luxury option with panoramic views and exclusive amenities.",
     image: "/images/rooms/standard/standard-room.jpeg",
     price: 0,
-    guests: 3,
-    size: 600
+    guests: 3
   }
 ];
 
@@ -83,22 +80,22 @@ export default function Rooms() {
                   <p className="text-gray-600 mb-6 font-light">{room.description}</p>
 
                   {/* Stats Bar */}
-                  <div className="flex items-center justify-between py-4 px-4 bg-gray-50 mb-6">
+                  <div className="flex items-center justify-center py-4 px-4 bg-gray-50 mb-6">
                     <div className="flex items-center gap-2 text-gray-700">
                       <Users size={18} />
                       <span className="text-sm">{room.guests} Guests</span>
                     </div>
-                    <div className="w-px h-6 bg-gray-300" />
-                    <div className="flex items-center gap-2 text-gray-700">
-                      <Maximize size={18} />
-                      <span className="text-sm">{room.size} Sq Ft</span>
-                    </div>
                   </div>
 
                   {/* Button */}
-                  <button className="w-full py-3 border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white font-semibold transition-all uppercase tracking-wider text-sm">
+                  <a
+                    href={`https://wa.me/917011070889?text=Hi, I want to book the ${encodeURIComponent(room.title)} at Mount Aura Stay & Dine.`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block w-full py-3 border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white font-semibold transition-all uppercase tracking-wider text-sm text-center"
+                  >
                     Reserve Now
-                  </button>
+                  </a>
                 </div>
               </div>
             </AnimatedSection>

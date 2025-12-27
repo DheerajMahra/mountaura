@@ -42,7 +42,7 @@ export default function Hero() {
               </span>
             </div>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-10 leading-none tracking-tight">
-              MountAura
+              Mount Aura
               <br />
               Stay & Dine
             </h1>

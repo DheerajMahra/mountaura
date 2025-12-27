@@ -61,7 +61,7 @@ export default function Contact() {
                 <MapPin className="text-white" size={28} />
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">Visit Us</h3>
-              <p className="text-gray-700 text-base font-semibold">MountAura Stay & Dine</p>
+              <p className="text-gray-700 text-base font-semibold">Mount Aura Stay & Dine</p>
               <p className="text-gray-600 text-sm mt-2 font-light">Near Main Road, Kanatal</p>
               <p className="text-gray-600 text-sm font-light">Uttarakhand – 249145</p>
             </div>
@@ -154,7 +154,7 @@ export default function Contact() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="MountAura Stay & Dine Location"
+                title="Mount Aura Stay & Dine Location"
               />
             </div>
           </AnimatedSection>

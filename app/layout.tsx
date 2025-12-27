@@ -2,24 +2,24 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "MountAura Stay & Dine – Kanatal, Uttarakhand | Luxury Hill Hotel",
+  title: "Mount Aura Stay & Dine – Kanatal, Uttarakhand | Luxury Hill Hotel",
   description:
-    "Nestled in the serene hills of Kanatal, MountAura Stay & Dine offers a perfect blend of comfort, scenic beauty, and warm hospitality. Experience breathtaking mountain views, cozy rooms, and authentic Pahadi cuisine.",
+    "Nestled in the serene hills of Kanatal, Mount Aura Stay & Dine offers a perfect blend of comfort, scenic beauty, and warm hospitality. Experience breathtaking mountain views, cozy rooms, and authentic Pahadi cuisine.",
   keywords:
     "MountAura, Kanatal hotel, Uttarakhand resort, hill station hotel, mountain resort, Kanatal accommodation, luxury hotel Kanatal, Tehri Lake, Surkanda Devi Temple",
-  authors: [{ name: "MountAura Stay & Dine" }],
+  authors: [{ name: "Mount Aura Stay & Dine" }],
   openGraph: {
-    title: "MountAura Stay & Dine – Your Home Amidst the Hills",
+    title: "Mount Aura Stay & Dine – Your Home Amidst the Hills",
     description:
-      "Experience serenity at MountAura Stay & Dine in Kanatal, Uttarakhand. Stunning valley views, cozy rooms, and warm hospitality await you.",
+      "Experience serenity at Mount Aura Stay & Dine in Kanatal, Uttarakhand. Stunning valley views, cozy rooms, and warm hospitality await you.",
     url: "https://mountaurakanatal.com",
-    siteName: "MountAura Stay & Dine",
+    siteName: "Mount Aura Stay & Dine",
     images: [
       {
         url: "/images/gallery/hotel-surroundings.jpeg",
         width: 1200,
         height: 630,
-        alt: "MountAura Stay & Dine - Hotel Surroundings"
+        alt: "Mount Aura Stay & Dine - Hotel Surroundings"
       }
     ],
     locale: "en_IN",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "MountAura Stay & Dine – Kanatal, Uttarakhand",
+    title: "Mount Aura Stay & Dine – Kanatal, Uttarakhand",
     description:
       "Your home amidst the hills. Experience comfort, scenic beauty, and warm hospitality.",
     images: ["/images/gallery/hotel-surroundings.jpeg"]

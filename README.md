@@ -1,6 +1,6 @@
-# MountAura Stay & Dine - Kanatal, Uttarakhand
+# Mount Aura Stay & Dine - Kanatal, Uttarakhand
 
-A modern, elegant single-scroll website for MountAura Stay & Dine, a luxury hill hotel in Kanatal, Uttarakhand. Built with Next.js 15, featuring smooth animations, SEO optimization, and a beautiful nature-inspired design.
+A modern, elegant single-scroll website for Mount Aura Stay & Dine, a luxury hill hotel in Kanatal, Uttarakhand. Built with Next.js 15, featuring smooth animations, SEO optimization, and a beautiful nature-inspired design.
 
 ## 🌟 Features
 
@@ -126,7 +126,7 @@ npm start
 
 ## 📝 License
 
-This project is created for MountAura Stay & Dine.
+This project is created for Mount Aura Stay & Dine.
 
 ## 🤝 Support
 
@@ -134,4 +134,4 @@ For any queries, contact: info@hotelmountaura.com
 
 ---
 
-Made with ❤️ for MountAura Stay & Dine
+Made with ❤️ for Mount Aura Stay & Dine

@@ -83,7 +83,7 @@ export default function Gallery() {
               Our Gallery
             </p>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight">
-              Moments at MountAura
+              Moments at Mount Aura
             </h2>
             <p className="text-lg text-gray-600 font-light max-w-2xl mx-auto">
               Explore the beauty and experiences that await you at our mountain retreat

@@ -8,7 +8,7 @@ const testimonials = [
     name: "Dheeraj Mahra",
     location: "New Delhi, India",
     rating: 5,
-    text: "Breathtaking views and outstanding hospitality. Perfect mountain getaway!",
+    text: "Great place with a great view. Food was good too. You will enjoy the stay for sure!",
     initials: "DM",
     bgColor: "from-pink-400 to-rose-500"
   },
@@ -98,9 +98,14 @@ export default function Testimonials() {
             <p className="text-gray-600 text-lg font-light mb-8">
               Want to share your experience with us?
             </p>
-            <button className="px-10 py-4 bg-primary-600 hover:bg-primary-700 text-white font-semibold transition-all uppercase tracking-wider text-sm">
+            <a
+              href="https://www.google.com/travel/search?q=Mount%20Aura%20Stay%20%26%20Dine&g2lb=4965990%2C72317059%2C72414906%2C72471280%2C72485658%2C72560029%2C72573224%2C72647020%2C72686036%2C72803964%2C72882230%2C72958624%2C73059275%2C73064764%2C73107089%2C73169520%2C73192290%2C73212427&hl=en-IN&gl=in&cs=1&ssta=1&ts=CAEaKwopEicyJTB4MzkwOGUxMWZjNTY4OTQ5NToweDljZTViZGZiZDA5NzIzODc&qs=CAEyFENnc0loOGZjaEwyXzdfS2NBUkFCOAI&ap=ugEHcmV2aWV3cw&ictx=111&ved=0CAAQ5JsGahcKEwiAjbnjjN2RAxUAAAAAHQAAAAAQBA"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block px-10 py-4 bg-primary-600 hover:bg-primary-700 text-white font-semibold transition-all uppercase tracking-wider text-sm"
+            >
               Write a Review
-            </button>
+            </a>
           </div>
         </AnimatedSection>
       </div>

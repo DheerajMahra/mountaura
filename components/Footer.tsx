@@ -1,6 +1,7 @@
 "use client";
 
 import { Facebook, Instagram, Youtube, Twitter, Phone, Mail, MapPin } from "lucide-react";
+import Link from "next/link";
 
 export default function Footer() {
   const scrollToSection = (id: string) => {
@@ -11,12 +12,14 @@ export default function Footer() {
   };
 
   const quickLinks = [
-    { label: "Home", id: "hero" },
-    { label: "About", id: "about" },
-    { label: "Rooms", id: "rooms" },
-    { label: "Gallery", id: "gallery" },
-    { label: "How to Reach", id: "how-to-reach" },
-    { label: "Contact", id: "contact" }
+    { label: "Home", id: "hero", type: "scroll" },
+    { label: "About", id: "about", type: "scroll" },
+    { label: "Rooms", id: "rooms", type: "scroll" },
+    { label: "Gallery", id: "gallery", type: "scroll" },
+    { label: "Attractions", href: "/attractions", type: "link" },
+    { label: "Policies", href: "/policies", type: "link" },
+    { label: "How to Reach", id: "how-to-reach", type: "scroll" },
+    { label: "Contact", id: "contact", type: "scroll" }
   ];
 
   return (
@@ -26,7 +29,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           {/* About Section */}
           <div>
-            <h3 className="text-2xl font-bold mb-4 text-primary-400">MountAura Stay & Dine</h3>
+            <h3 className="text-2xl font-bold mb-4 text-primary-400">Mount Aura Stay & Dine</h3>
             <p className="text-gray-400 font-light leading-relaxed mb-6">
               Experience the serenity of the Himalayas at MountAura. Your perfect mountain retreat
               awaits in the heart of Kanatal, Uttarakhand.
@@ -61,13 +64,22 @@ export default function Footer() {
             <h4 className="text-lg font-bold mb-4">Quick Links</h4>
             <ul className="space-y-2">
               {quickLinks.map((link) => (
-                <li key={link.id}>
-                  <button
-                    onClick={() => scrollToSection(link.id)}
-                    className="text-gray-400 hover:text-primary-400 transition-colors font-light"
-                  >
-                    {link.label}
-                  </button>
+                <li key={link.label}>
+                  {link.type === "link" ? (
+                    <Link
+                      href={link.href!}
+                      className="text-gray-400 hover:text-primary-400 transition-colors font-light"
+                    >
+                      {link.label}
+                    </Link>
+                  ) : (
+                    <button
+                      onClick={() => scrollToSection(link.id!)}
+                      className="text-gray-400 hover:text-primary-400 transition-colors font-light"
+                    >
+                      {link.label}
+                    </button>
+                  )}
                 </li>
               ))}
             </ul>
@@ -80,7 +92,7 @@ export default function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin className="text-primary-400 mt-1 flex-shrink-0" size={20} />
                 <div className="text-gray-400 font-light text-sm">
-                  <p>MountAura Stay & Dine</p>
+                  <p>Mount Aura Stay & Dine</p>
                   <p>Near Main Road, Kanatal</p>
                   <p>Uttarakhand – 249145</p>
                 </div>
@@ -110,7 +122,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 pt-8">
           <div className="text-center text-gray-400 text-sm">
-            <p>© {new Date().getFullYear()} MountAura Stay & Dine. All Rights Reserved.</p>
+            <p>© {new Date().getFullYear()} Mount Aura Stay & Dine. All Rights Reserved.</p>
           </div>
         </div>
       </div>

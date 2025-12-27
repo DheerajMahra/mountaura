@@ -56,7 +56,7 @@ export default function Attractions() {
               Nearby Attractions
             </h2>
             <p className="text-lg text-gray-600 font-light max-w-2xl mx-auto">
-              Discover the natural wonders and cultural treasures around MountAura
+              Discover the natural wonders and cultural treasures around Mount Aura
             </p>
           </div>
         </AnimatedSection>
@@ -88,13 +88,9 @@ export default function Attractions() {
                 {/* Content */}
                 <div className="p-6 flex flex-col flex-grow">
                   <h3 className="text-2xl font-bold text-gray-900 mb-3">{attraction.title}</h3>
-                  <p className="text-gray-600 font-light leading-relaxed mb-4 flex-grow">
+                  <p className="text-gray-600 font-light leading-relaxed flex-grow">
                     {attraction.description}
                   </p>
-                  <button className="text-primary-600 hover:text-primary-700 font-semibold text-sm uppercase tracking-wider flex items-center gap-2 group-hover:gap-3 transition-all">
-                    Learn More
-                    <span>→</span>
-                  </button>
                 </div>
               </div>
             </AnimatedSection>
