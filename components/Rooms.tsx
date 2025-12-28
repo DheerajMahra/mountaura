@@ -2,29 +2,25 @@
 
 import Image from "next/image";
 import AnimatedSection from "./AnimatedSection";
-import { Users } from "lucide-react";
 
 const rooms = [
+  {
+    title: "Standard Room",
+    description: "Comfortable stay with valley views and essential amenities.",
+    image: "/images/rooms/standard/standard-room.jpeg",
+    price: 2499
+  },
   {
     title: "Deluxe Room",
     description: "Perfect for couples with valley views and modern comfort.",
     image: "/images/rooms/deluxe/deluxe-room.jpeg",
-    price: 0, 
-    guests: 2
+    price: 3499
   },
   {
     title: "Super Deluxe Room",
     description: "Spacious accommodation for families with stunning views.",
-    image: "/images/rooms/family/family-room.jpeg",
-    price: 0,  
-    guests: 4
-  },
-  {
-    title: "Standard Room",
-    description: "Luxury option with panoramic views and exclusive amenities.",
-    image: "/images/rooms/standard/standard-room.jpeg",
-    price: 0,
-    guests: 3
+    image: "/images/rooms/super-deluxe/super-deluxe.jpeg",
+    price: 3999
   }
 ];
 
@@ -65,27 +61,12 @@ export default function Rooms() {
 
                 {/* Content */}
                 <div className="p-8">
-                  <div className="flex justify-between items-start mb-4">
-                    <h3 className="text-2xl font-bold text-gray-900">{room.title}</h3>
-                    <div className="text-right">
-                      {!!room.price && (
-                        <>
-                          <p className="text-3xl font-bold text-primary-600">₹{room.price}</p>
-                          <p className="text-xs text-gray-500">per night</p>
-                        </>
-                      )}
-                    </div>
+                  <h3 className="text-xl font-bold text-gray-900 mb-2">{room.title}</h3>
+                  <div className="flex items-baseline gap-2 mb-4">
+                    <p className="text-2xl font-bold text-primary-600">₹{room.price}</p>
                   </div>
 
                   <p className="text-gray-600 mb-6 font-light">{room.description}</p>
-
-                  {/* Stats Bar */}
-                  <div className="flex items-center justify-center py-4 px-4 bg-gray-50 mb-6">
-                    <div className="flex items-center gap-2 text-gray-700">
-                      <Users size={18} />
-                      <span className="text-sm">{room.guests} Guests</span>
-                    </div>
-                  </div>
 
                   {/* Button */}
                   <a

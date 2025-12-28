@@ -93,7 +93,7 @@ export default function Footer() {
                 <MapPin className="text-primary-400 mt-1 flex-shrink-0" size={20} />
                 <div className="text-gray-400 font-light text-sm">
                   <p>Mount Aura Stay & Dine</p>
-                  <p>Near Main Road, Kanatal</p>
+                  <p>Main Road, Kanatal</p>
                   <p>Uttarakhand – 249145</p>
                 </div>
               </div>

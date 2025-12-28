@@ -11,6 +11,7 @@ export default function PoliciesPage() {
 
   useEffect(() => {
     setMounted(true);
+    window.scrollTo(0, 0);
   }, []);
 
   if (!mounted) return null;

@@ -1,11 +1,12 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import AnimatedSection from "./AnimatedSection";
 import { useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 
-const galleryImages = [
+export const galleryImages = [
   {
     url: "/images/gallery/morning-view.jpeg",
     title: "Morning View",
@@ -17,19 +18,29 @@ const galleryImages = [
     category: "Views"
   },
   {
-    url: "/images/gallery/deluxe-room-view-1.jpeg",
-    title: "Deluxe Room View",
-    category: "Views"
+    url: "/images/gallery/resturant.jpeg",
+    title: "Restaurant",
+    category: "Dining"
   },
   {
-    url: "/images/gallery/hotel-view.jpeg",
-    title: "Hotel View",
+    url: "/images/gallery/parking.jpeg",
+    title: "Resturant & Parking",
     category: "Property"
   },
   {
     url: "/images/gallery/hotel-surroundings.jpeg",
     title: "Hotel Surroundings",
     category: "Property"
+  },
+  {
+    url: "/images/gallery/deluxe-room-view-1.jpeg",
+    title: "Deluxe Room View",
+    category: "Views"
+  },
+  {
+    url: "/images/gallery/deluxe.jpeg",
+    title: "Deluxe Room",
+    category: "Rooms"
   },
   {
     url: "/images/gallery/room.jpeg",
@@ -42,29 +53,45 @@ const galleryImages = [
     category: "Rooms"
   },
   {
-    url: "/images/gallery/resturant.jpeg",
-    title: "Restaurant",
+    url: "/images/gallery/balcony_1.jpeg",
+    title: "Balcony View",
+    category: "Views"
+  },
+  {
+    url: "/images/gallery/food.jpeg",
+    title: "Delicious Food",
     category: "Dining"
   },
   {
-    url: "/images/gallery/parking.jpeg",
-    title: "Resturant & Parking",
+    url: "/images/gallery/hotel-view.jpeg",
+    title: "Hotel View",
     category: "Property"
+  },
+  {
+    url: "/images/gallery/hero_1.jpeg",
+    title: "Hotel View",
+    category: "Views"
   }
 ];
 
-export default function Gallery() {
+interface GalleryProps {
+  showViewMore?: boolean;
+  limit?: number;
+}
+
+export default function Gallery({ showViewMore = true, limit }: GalleryProps) {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
+  const displayImages = limit ? galleryImages.slice(0, limit) : galleryImages;
 
   const nextImage = () => {
     if (selectedImage !== null) {
-      setSelectedImage((selectedImage + 1) % galleryImages.length);
+      setSelectedImage((selectedImage + 1) % displayImages.length);
     }
   };
 
   const prevImage = () => {
     if (selectedImage !== null) {
-      setSelectedImage((selectedImage - 1 + galleryImages.length) % galleryImages.length);
+      setSelectedImage((selectedImage - 1 + displayImages.length) % displayImages.length);
     }
   };
 
@@ -93,7 +120,7 @@ export default function Gallery() {
 
         {/* Gallery Grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
-          {galleryImages.map((image, index) => (
+          {displayImages.map((image, index) => (
             <AnimatedSection key={index} delay={index * 0.05}>
               <div
                 className="relative h-72 overflow-hidden cursor-pointer group"
@@ -117,6 +144,20 @@ export default function Gallery() {
             </AnimatedSection>
           ))}
         </div>
+
+        {/* View More Button */}
+        {showViewMore && (
+          <AnimatedSection delay={0.3}>
+            <div className="text-center mt-12">
+              <Link
+                href="/gallery"
+                className="inline-block px-10 py-4 bg-primary-600 hover:bg-primary-700 text-white font-semibold transition-all uppercase tracking-wider text-sm"
+              >
+                View More
+              </Link>
+            </div>
+          </AnimatedSection>
+        )}
       </div>
 
       {/* Carousel Lightbox */}
@@ -161,8 +202,8 @@ export default function Gallery() {
           <div className="max-w-6xl w-full px-4" onClick={e => e.stopPropagation()}>
             <div className="relative w-full" style={{ maxHeight: "85vh", aspectRatio: "16/10" }}>
               <Image
-                src={galleryImages[selectedImage].url}
-                alt={galleryImages[selectedImage].title}
+                src={displayImages[selectedImage].url}
+                alt={displayImages[selectedImage].title}
                 fill
                 sizes="(max-width: 1536px) 100vw, 1536px"
                 className="object-contain"
@@ -173,13 +214,13 @@ export default function Gallery() {
             {/* Image Info */}
             <div className="text-center mt-6">
               <p className="text-primary-400 text-sm uppercase tracking-wider mb-2">
-                {galleryImages[selectedImage].category}
+                {displayImages[selectedImage].category}
               </p>
               <h3 className="text-white text-2xl font-bold mb-4">
-                {galleryImages[selectedImage].title}
+                {displayImages[selectedImage].title}
               </h3>
               <p className="text-gray-400 text-sm">
-                {selectedImage + 1} / {galleryImages.length}
+                {selectedImage + 1} / {displayImages.length}
               </p>
             </div>
           </div>

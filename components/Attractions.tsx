@@ -9,35 +9,35 @@ const attractions = [
     title: "Surkanda Devi Temple",
     image: "/images/attractions/surkanda-devi-temple.jpeg",
     description: "Ancient temple with panoramic mountain views",
-    distance: "8 km"
-  },
-  {
-    title: "Tehri Lake",
-    image: "/images/attractions/tehri-lake.jpeg",
-    description: "Stunning artificial reservoir for water sports",
-    distance: "25 km"
-  },
-  {
-    title: "Dhanaulti Eco Park",
-    image: "/images/attractions/dhanaulti-eco-park.jpeg",
-    description: "Dense deodar forests and nature trails",
-    distance: "15 km"
+    distance: "7 km"
   },
   {
     title: "Kaudia Forest",
     image: "/images/attractions/kaudia-forest.webp",
     description: "Peaceful woodland trails and birdwatching",
-    distance: "5 km"
+    distance: "1 km"
   },
   {
-    title: "Jungle Safari",
-    image: "/images/attractions/jungle-safari.avif",
-    description: "Wildlife adventure and nature exploration",
-    distance: "12 km"
+    title: "Dhanaulti Eco Park",
+    image: "/images/attractions/dhanaulti-eco-park.jpeg",
+    description: "Dense deodar forests and nature trails",
+    distance: "14 km"
+  },
+  {
+    title: "Tehri Lake",
+    image: "/images/attractions/tehri-lake.jpeg",
+    description: "Stunning artificial reservoir for water sports",
+    distance: "26 km"
+  },
+  {
+    title: "Mussoorie & Landour",
+    image: "/images/attractions/saur-village.webp",
+    description: "Queen of Hills with colonial charm and scenic views",
+    distance: "40 km"
   },
   {
     title: "Saur Village",
-    image: "/images/attractions/saur-village.webp",
+    image: "/images/attractions/jungle-safari.avif",
     description: "Mysterious abandoned village with history",
     distance: "10 km"
   }

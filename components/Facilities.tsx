@@ -9,9 +9,7 @@ import {
   Wifi,
   Car,
   Coffee,
-  Dumbbell,
   Wind,
-  Shield
 } from "lucide-react";
 
 const facilities = [
@@ -48,7 +46,7 @@ const facilities = [
   {
     icon: Coffee,
     title: "Room Service",
-    description: "24/7 availability"
+    description: "Quick & responsive"
   },
   {
     icon: Wind,

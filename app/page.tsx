@@ -29,7 +29,7 @@ export default function Home() {
       <About />
       <Rooms />
       <Facilities />
-      <Gallery />
+      <Gallery limit={6} />
       <Testimonials />
       <HowToReach />
       <Contact />

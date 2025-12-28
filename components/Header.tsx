@@ -44,7 +44,7 @@ export default function Header() {
   const navItems = [
     { label: "Home", id: "hero", type: "scroll" },
     { label: "Rooms", id: "rooms", type: "scroll" },
-    { label: "Gallery", id: "gallery", type: "scroll" },
+    { label: "Gallery", href: "/gallery", type: "link" },
     { label: "Attractions", href: "/attractions", type: "link" },
     { label: "Policies", href: "/policies", type: "link" },
     { label: "How to Reach", id: "how-to-reach", type: "scroll" },

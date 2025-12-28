@@ -17,7 +17,7 @@ export default function Hero() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
         <Image
-          src="/images/gallery/hotel-surroundings.jpeg"
+          src="/images/gallery/hero_1.jpeg"
           alt="Mountain landscape"
           fill
           priority
