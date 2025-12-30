@@ -6,82 +6,21 @@ import AnimatedSection from "./AnimatedSection";
 import { useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 
-export const galleryImages = [
-  {
-    url: "/images/gallery/morning-view.jpeg",
-    title: "Morning View",
-    category: "Views"
-  },
-  {
-    url: "/images/gallery/deluxe-room-view.jpeg",
-    title: "Deluxe Room View",
-    category: "Views"
-  },
-  {
-    url: "/images/gallery/resturant.jpeg",
-    title: "Restaurant",
-    category: "Dining"
-  },
-  {
-    url: "/images/gallery/parking.jpeg",
-    title: "Resturant & Parking",
-    category: "Property"
-  },
-  {
-    url: "/images/gallery/hotel-surroundings.jpeg",
-    title: "Hotel Surroundings",
-    category: "Property"
-  },
-  {
-    url: "/images/gallery/deluxe-room-view-1.jpeg",
-    title: "Deluxe Room View",
-    category: "Views"
-  },
-  {
-    url: "/images/gallery/deluxe.jpeg",
-    title: "Deluxe Room",
-    category: "Rooms"
-  },
-  {
-    url: "/images/gallery/room.jpeg",
-    title: "Room",
-    category: "Rooms"
-  },
-  {
-    url: "/images/gallery/bathroom.jpeg",
-    title: "Bathroom",
-    category: "Rooms"
-  },
-  {
-    url: "/images/gallery/balcony_1.jpeg",
-    title: "Balcony View",
-    category: "Views"
-  },
-  {
-    url: "/images/gallery/food.jpeg",
-    title: "Delicious Food",
-    category: "Dining"
-  },
-  {
-    url: "/images/gallery/hotel-view.jpeg",
-    title: "Hotel View",
-    category: "Property"
-  },
-  {
-    url: "/images/gallery/hero_1.jpeg",
-    title: "Hotel View",
-    category: "Views"
-  }
-];
+export interface GalleryImage {
+  url: string;
+  title: string;
+  category: string;
+}
 
 interface GalleryProps {
+  images: GalleryImage[];
   showViewMore?: boolean;
   limit?: number;
 }
 
-export default function Gallery({ showViewMore = true, limit }: GalleryProps) {
+export default function Gallery({ images, showViewMore = true, limit }: GalleryProps) {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
-  const displayImages = limit ? galleryImages.slice(0, limit) : galleryImages;
+  const displayImages = limit ? images.slice(0, limit) : images;
 
   const nextImage = () => {
     if (selectedImage !== null) {
@@ -121,7 +60,7 @@ export default function Gallery({ showViewMore = true, limit }: GalleryProps) {
         {/* Gallery Grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
           {displayImages.map((image, index) => (
-            <AnimatedSection key={index} delay={index * 0.05}>
+            <AnimatedSection key={image.url} delay={index * 0.05}>
               <div
                 className="relative h-72 overflow-hidden cursor-pointer group"
                 onClick={() => setSelectedImage(index)}

@@ -1,30 +1,8 @@
-"use client";
-
-import { useState, useEffect } from "react";
-import Header from "@/components/Header";
-import Gallery from "@/components/Gallery";
-import Footer from "@/components/Footer";
-import FloatingElements from "@/components/FloatingElements";
+import { getGalleryImages } from "@/lib/getGalleryImages";
+import GalleryPageClient from "@/components/GalleryPageClient";
 
 export default function GalleryPage() {
-  const [mounted, setMounted] = useState(false);
+  const galleryImages = getGalleryImages();
 
-  useEffect(() => {
-    setMounted(true);
-    window.scrollTo(0, 0);
-  }, []);
-
-  if (!mounted) return null;
-
-  return (
-    <main className="overflow-x-hidden">
-      <Header />
-      <div className="pt-20">
-        <Gallery showViewMore={false} />
-      </div>
-      <Footer />
-      <FloatingElements />
-    </main>
-  );
+  return <GalleryPageClient galleryImages={galleryImages} />;
 }
-

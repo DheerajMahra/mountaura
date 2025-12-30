@@ -105,9 +105,6 @@ export default function Policies() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <AnimatedSection>
           <div className="text-center mb-16">
-            <p className="text-primary-600 uppercase tracking-widest text-sm font-semibold mb-4">
-              Important Information
-            </p>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4 tracking-tight">
               Hotel Policy
             </h2>

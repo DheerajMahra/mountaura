@@ -31,15 +31,21 @@ const attractions = [
   },
   {
     title: "Mussoorie & Landour",
-    image: "/images/attractions/saur-village.webp",
+    image: "/images/attractions/musoorie.jpg",
     description: "Queen of Hills with colonial charm and scenic views",
     distance: "40 km"
   },
   {
     title: "Saur Village",
-    image: "/images/attractions/jungle-safari.avif",
+    image: "/images/attractions/saur-village.webp",
     description: "Mysterious abandoned village with history",
-    distance: "10 km"
+    distance: "12 km"
+  },
+  {
+    title: "Jungle Safari",
+    image: "/images/attractions/jungle-safari.avif",
+    description: "Experience the thrill of jungle safari",
+    distance: "5 km"
   }
 ];
 

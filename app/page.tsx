@@ -1,40 +1,8 @@
-"use client";
-
-import { useState, useEffect } from "react";
-import Header from "@/components/Header";
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Rooms from "@/components/Rooms";
-import Facilities from "@/components/Facilities";
-import Testimonials from "@/components/Testimonials";
-import Gallery from "@/components/Gallery";
-import HowToReach from "@/components/HowToReach";
-import Contact from "@/components/Contact";
-import Footer from "@/components/Footer";
-import FloatingElements from "@/components/FloatingElements";
+import { getGalleryImages } from "@/lib/getGalleryImages";
+import HomeClient from "@/components/HomeClient";
 
 export default function Home() {
-  const [mounted, setMounted] = useState(false);
+  const galleryImages = getGalleryImages();
 
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  if (!mounted) return null;
-
-  return (
-    <main className="overflow-x-hidden">
-      <Header />
-      <Hero />
-      <About />
-      <Rooms />
-      <Facilities />
-      <Gallery limit={6} />
-      <Testimonials />
-      <HowToReach />
-      <Contact />
-      <Footer />
-      <FloatingElements />
-    </main>
-  );
+  return <HomeClient galleryImages={galleryImages} />;
 }
