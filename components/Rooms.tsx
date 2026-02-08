@@ -17,7 +17,7 @@ const rooms = [
     price: 3499
   },
   {
-    title: "Super Deluxe Room",
+    title: "Triple Family Room",
     description: "Spacious accommodation for families with stunning views.",
     image: "/images/rooms/super-deluxe/super-deluxe.jpeg",
     price: 3999
