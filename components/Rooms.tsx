@@ -8,19 +8,19 @@ const rooms = [
     title: "Standard Room",
     description: "Comfortable stay with valley views and essential amenities.",
     image: "/images/rooms/standard/standard-room.jpeg",
-    price: 2499
+    price: 3450
   },
   {
     title: "Deluxe Room",
     description: "Perfect for couples with valley views and modern comfort.",
     image: "/images/rooms/deluxe/deluxe-room.jpeg",
-    price: 3499
+    price: 4250
   },
   {
     title: "Triple Family Room",
     description: "Spacious accommodation for families with stunning views.",
     image: "/images/rooms/super-deluxe/super-deluxe.jpeg",
-    price: 3999
+    price: 5750
   }
 ];
 
