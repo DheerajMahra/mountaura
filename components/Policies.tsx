@@ -42,7 +42,7 @@ const policies = [
     icon: Bed,
     title: "Extra Bed & Mattress",
     items: [
-      "Extra bed or mattress is provided on request and is chargeable",
+      "Extra bed or mattress is provided on request at ₹700 per night",
       "Subject to availability"
     ]
   },
